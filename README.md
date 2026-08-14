@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001A57,50:9D4EDD,100:009C8C&height=280&section=header&text=Ariana%20Franco&fontSize=75&fontAlignY=40&animation=fadeIn&fontColor=ffffff" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:054A91,25:3E7CB1,50:81A4CD,100:DBE4EE&height=280&section=header&text=Ariana%20Franco&fontSize=75&fontAlignY=40&animation=fadeIn&fontColor=ffffff" width="100%" />
 </div>
 
 ## Hi there 👋
