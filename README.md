@@ -53,10 +53,10 @@
 - AI and One Health
 
 ### 🧬 OncoTwin: Gemelos digitales en Oncología (Hospital Clínico San Carlos). 
-[![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_ONCOTwin-007A87?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/ArianaMariia/ArianaMariia/raw/main/certificado_ARIANA_FRANCO_CASTRO_OncoTwin.pdf)
+[![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_ONCOTwin-007A87?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/ArianaMariia/ArianaMariia/blob/main/certificado_ARIANA_FRANCO_CASTRO_OncoTwin.pdf)
 
 ### Formación DATAMAD 2026 Facultad de Estudios Estadísticos (UCM).
-[![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_DATAMAD-007A87?style=for-the-badge&logo=googlescholar&logoColor=purple)](https://github.com/ArianaMariia/ArianaMariia/blob/main/CERTIFICADO%20FORMACI%C3%93N_DATAMAD2026_5Y6NOV-8.pdf)
+[![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_DATAMAD-purple?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/ArianaMariia/ArianaMariia/blob/main/CERTIFICADO%20FORMACI%C3%93N_DATAMAD2026_5Y6NOV-8.pdf)
 
 ## 📫 How to reach me: 
 
