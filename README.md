@@ -12,14 +12,21 @@
 ### Core Languages
 
 <p>
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="60"
-height="60" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="60" height="60" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="60" height="60" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="60" height="60" />
 <img src="https://www.vectorlogo.zone/logos/sas/sas-icon.svg" alt="SAS" width="60" height="60" />
   
 </p>
 
+### Databases (SQL & NoSQL)
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="60" height="60" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="60" height="60" />
+  <img src="https://img.shields.io/badge/NoSQL-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="NoSQL" height="30" />
+
+</p>
 
 ### IDEs
 <p>
@@ -48,7 +55,8 @@ height="60" />
 ### 🧬 OncoTwin: Gemelos digitales en Oncología (Hospital Clínico San Carlos). 
 [![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_ONCOTwin-007A87?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/ArianaMariia/ArianaMariia/raw/main/certificado_ARIANA_FRANCO_CASTRO_OncoTwin.pdf)
 
-[![Ver Certificado](CERTIFICADO FORMACIÓN_DATAMAD2026_5Y6NOV-8.pdf)
+### Formación DATAMAD 2026 Facultad de Estudios Estadísticos (UCM).
+[![Ver Certificado](https://github.com/ArianaMariia/ArianaMariia/blob/main/CERTIFICADO%20FORMACI%C3%93N_DATAMAD2026_5Y6NOV-8.pdf)
 
 ## 📫 How to reach me: 
 
