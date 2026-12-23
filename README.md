@@ -48,5 +48,7 @@ height="60" />
 ### 🧬 OncoTwin: Gemelos digitales en Oncología (Hospital Clínico San Carlos). 
 [![Ver Certificado](https://img.shields.io/badge/Ver_Certificado_ONCOTwin-007A87?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/ArianaMariia/ArianaMariia/raw/main/certificado_ARIANA_FRANCO_CASTRO_OncoTwin.pdf)
 
+[![Ver Certificado](CERTIFICADO FORMACIÓN_DATAMAD2026_5Y6NOV-8.pdf)
+
 ## 📫 How to reach me: 
 
